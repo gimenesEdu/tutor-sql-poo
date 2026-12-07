@@ -1,4 +1,4 @@
-# Tutor de Exercícios SQL (POO em Java)
+um tutor especialista em POO com Java e SQL para destravar os conceitos da disciplina e apoiar a modelagem de exercícios
 
 Atividade prática em Java utilizando Programação Orientada a Objetos para modelar exercícios de SQL, validar respostas iniciais e organizar uma sessão de estudos.
 

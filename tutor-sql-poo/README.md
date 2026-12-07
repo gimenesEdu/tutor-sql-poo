@@ -13,3 +13,20 @@ Atividade prática em Java utilizando Programação Orientada a Objetos para mod
 - Integrar com banco de dados real (SQLite via JDBC).
 - Criar interface visual/interativa.
 - Conectar com o material de apoio montado no NotebookLM.
+
+## Fontes
+video\_youtube
+
+Curso Completo de Java Do ZERO ao Avançado🔥🔥
+
+video\_youtube
+
+Do Zero ao Júnior em JAVA - CURSO COMPLETO
+
+--Image of: --
+
+Lesson: Object-Oriented Programming Concepts (The Java™ Tutorials &gt; Learning the Java Language) / oracle
+
+--Image of: --
+
+Object-Oriented-Programming Concepts in Java | Baeldung
